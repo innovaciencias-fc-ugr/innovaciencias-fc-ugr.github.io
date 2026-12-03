@@ -1309,6 +1309,16 @@ var actividades = [
         horaFin: "11:00",
         lugar: "Aula A14",
         descripcion: "Taller de introducción a Markdown y su uso en la creación de material docente. Se explicarán las bases de Markdown, cómo crear documentos y cómo exportarlos a distintos formatos."
+    },
+    {
+        nombre: "Experiencias en el aula con gamificación", 
+        grupo: "Grupo 1, Gamificación en la docencia (2026/27)",
+        ponente: "David Carmona López",
+        fecha: "2026-12-09",
+        horaInicio: "12:30",
+        horaFin: "13:30",
+        lugar: "Aula A03",
+        descripcion: "Se compartirán experiencias reales de la aplicación de la gamificación en el aula. El objetivo es inspirar a otros docentes a implementar estrategias de gamificación en sus asignaturas."
     }
     /*
     // Plantilla para próximas actividades
