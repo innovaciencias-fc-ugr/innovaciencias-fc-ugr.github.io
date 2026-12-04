@@ -1324,7 +1324,7 @@ var actividades = [
         nombre: "Taller de HackMD", 
         grupo: "Grupo 4, Creación de Material Docente (2026/27)",
         ponente: "Pedro A. García Sánchez",
-        fecha: "2026-12-09",
+        fecha: "2026-12-18",
         horaInicio: "09:00",
         horaFin: "11:00",
         lugar: "Aula A14",
