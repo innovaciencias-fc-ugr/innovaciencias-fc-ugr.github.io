@@ -1319,6 +1319,16 @@ var actividades = [
         horaFin: "13:30",
         lugar: "Aula A03",
         descripcion: "Se compartirán experiencias reales de la aplicación de la gamificación en el aula. El objetivo es inspirar a otros docentes a implementar estrategias de gamificación en sus asignaturas."
+    },
+    {
+        nombre: "Taller de HackMD", 
+        grupo: "Grupo 4, Creación de Material Docente (2026/27)",
+        ponente: "Pedro A. García Sánchez",
+        fecha: "2026-12-09",
+        horaInicio: "09:00",
+        horaFin: "11:00",
+        lugar: "Aula A14",
+        descripcion: "Tras el taller de Markdown, pasamos a hacer algo un poco más elaborado: usar la plataforma hackmd.io para crear documentos, páginas web, transparencias y libros."
     }
     /*
     // Plantilla para próximas actividades
