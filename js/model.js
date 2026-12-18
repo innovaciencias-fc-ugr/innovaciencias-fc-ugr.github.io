@@ -1339,6 +1339,16 @@ var actividades = [
         horaFin: "11:00",
         lugar: "Aula A14",
         descripcion: "Tras el taller de Markdown, pasamos a hacer algo un poco más elaborado: usar la plataforma hackmd.io para crear documentos, páginas web, transparencias y libros."
+    },
+    {
+        nombre: "Primera reunión", 
+        grupo: "Grupo 3, Metodologías para trabajos de fin de grado y gestión docente (2026/27)",
+        ponente: "Óscar Ballesteros",
+        fecha: "2027-01-12",
+        horaInicio: "12:00",
+        horaFin: "13:00",
+        lugar: "Aula A10",
+        descripcion: "Primera reunión del grupo de Metodologías para trabajos de fin de grado y gestión docente (2026/27)."
     }
     /*
     // Plantilla para próximas actividades
