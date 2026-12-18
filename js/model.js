@@ -1300,6 +1300,16 @@ var actividades = [
         lugar: "A03",
         descripcion: "Primera reunión inicial para hablar de las actividades que se realizarán a lo largo del curso."
     },
+     {
+        nombre: "Diseño y creación de materiales docentes con IA generativa", 
+        grupo: "Grupo 7, Inteligencia artificial generativa en la docencia",
+        ponente: "Francisco Javier Moreno Ruiz, director Director Técnico Formación on Line del CEPRUD",
+        fecha: "2026-12-11",
+        horaInicio: "11:00",
+        horaFin: "12:00",
+        lugar: "Aula G05",
+        descripcion: "Taller práctico sobre cómo aprovechar la inteligencia artificial generativa para mejorar el diseño y la elaboración de materiales docentes."
+    },
     {
         nombre: "Taller de Markdown", 
         grupo: "Grupo 4, Creación de Material Docente (2026/27)",
